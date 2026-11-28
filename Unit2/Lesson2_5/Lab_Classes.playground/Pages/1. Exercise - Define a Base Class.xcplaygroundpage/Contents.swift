@@ -17,25 +17,21 @@ left and positive numbers place the ship further to the right. The default value
 
 class Spaceship {
  let name: String
- let health: Int
- let position: Int
+ var health: Int
+ var position: Int
  init(name: String, position: Int, health: Int) {
   self.name = name
   self.health = health
   self.position = position
  } // end init
-
 func moveLeft(){
 position = position - 1
- }
+ }Use Control + Shift + m to toggle the tab key moving focus. Alternatively, use esc then tab to move to the next interactive element on the page.
 
 func moveRight(){
  position = position + 1
 }
  let falcon = Spaceship(name: "falcon", position: 0, health: 0)
-} // end Spaceship
-
-
 
 moveLeft()
 print(position)
@@ -43,6 +39,7 @@ moveLeft()
 print(position)
 moveRight()
 print(position)
+} // end Spaceship
 
 //:  Go back and add a method called `moveLeft()` to the definition of `Spaceship`. 
 // This method should adjust the position of the spaceship to the left by one. Add a
@@ -50,8 +47,14 @@ print(position)
 // these methods exist, use them to move `falcon` to the left twice and to the right 
 // once. Print the new position of `falcon` after each change in position.
  
+// (see above)
 
-//:  The last thing `Spaceship` needs for this example is a method to handle what happens if the ship gets hit. Go back and add a method `wasHit()` to `Spaceship` that will decrement the ship's health by 5, then if `health` is less than or equal to 0 will print "Sorry, your ship was hit one too many times. Do you want to play again?" Once this method exists, call it on `falcon` and print out the value of `health`.
+//:  The last thing `Spaceship` needs for this example is a method to handle what 
+// happens if the ship gets hit. Go back and add a method `wasHit()` to `Spaceship` 
+// that will decrement the ship's health by 5, then if `health` is less than or equal 
+// to 0 will print "Sorry, your ship was hit one too many times. Do you want to play
+// again?" Once this method exists, call it on `falcon` and print out the value of 
+// `health`.
 
 
 /*:
