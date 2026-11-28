@@ -56,6 +56,34 @@ print(position)
 // again?" Once this method exists, call it on `falcon` and print out the value of 
 // `health`.
 
+// Online Swift compiler (editor)
+// Write and run Swift online using this editor.
+
+class Spaceship {
+ let name: String
+ var health: Int
+ var position: Int
+ init(name: String, position: Int, health: Int) {
+  self.name = name
+  self.health = health
+  self.position = position
+ } // end init
+func moveLeft(){
+position = position - 1
+ }
+func moveRight(){
+ position = position + 1
+}
+  func wasHit(){
+    health = health+5
+    if health <= 0 { print("Sorry, your ship was hit one too many times. Do you want to play again?")}
+  }
+ let falcon = Spaceship(name: "falcon", position: 0, health: 0)
+
+
+} // end Spaceship
+wasHit()
+print(health)
 
 /*:
 page 1 of 4  |  [Next: Exercise - Create a Subclass](@next)
