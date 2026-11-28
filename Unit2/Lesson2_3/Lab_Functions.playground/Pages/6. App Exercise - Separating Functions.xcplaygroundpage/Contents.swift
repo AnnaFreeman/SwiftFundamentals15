@@ -26,8 +26,14 @@ func calculatePace(currentDistance: Double, totalDistance: Double, currentTime: 
 //value.
 
 func pacing(currentDistance: Double, totalDistance: Double, currentTime: Double, goalTime: Double) {
-
+calculatePace = currentDistance/currentTime
+ return calculatePace
+ if calculatePace < goalTime {print("Keep it up!")}
+ else {print("You've got to push it just a bit harder!")}
 }
+
+pacing()
+print(pacing())
 
 /*:
  _Copyright © 2023 Apple Inc._
