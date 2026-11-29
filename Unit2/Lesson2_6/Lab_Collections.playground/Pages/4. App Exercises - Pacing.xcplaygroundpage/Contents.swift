@@ -21,12 +21,21 @@ print(paces)
 //:  Imagine the user in question gets faster over time and decides to update his/her pacing on runs. Update the values of "Medium" and 
 // "Fast" to 7.5 and 5.8, respectively. Print the dictionary.
 
+let oldValue = paces.updateValue(7.5, forKey: "Medium")
+let oldValue = paces.updateValue(5.8, forKey: "Fast")
+print(paces)
 
 //:  Imagine the user in question decides not to store "Sprint" as one his/her regular paces. Remove "Sprint" from the dictionary.
 // Print the dictionary.
 
+let sprint = paces.remove(at: 3)
+print(paces)
 
-//:  When a user chooses a pace, you want the app to print a statement stating that it will keep him/her on pace. Imagine a user chooses "Medium." Accessing the value from the dictionary, print a statement saying "Okay! I'll keep you at a <INSERT PACE VALUE HERE> minute mile pace."
+//:  When a user chooses a pace, you want the app to print a statement stating that it will keep him/her on pace. 
+// Imagine a user chooses "Medium." Accessing the value from the dictionary, print a statement saying
+// "Okay! I'll keep you at a <INSERT PACE VALUE HERE> minute mile pace."
+
+print("Okay!  I'll keep you at <paces[1]> minute mile pace.")
 
 
 /*:
