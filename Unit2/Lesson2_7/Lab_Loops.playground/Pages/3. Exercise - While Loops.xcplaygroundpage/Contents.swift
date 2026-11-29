@@ -15,7 +15,7 @@ var randomRoll = Int.random(in: 1...6)
 repeat {
   print(Int.random(in: 1...6))
 
-  if randomRoll == 1 {
+  if (Int.random(in: 1...6)) == 1 {
     print("stop")
     break
   }
