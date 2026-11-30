@@ -6,13 +6,29 @@
 let alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 
 for (index, letter) in alphabet.enumerated() {
- print(index.isMultiple(of: 2), \(letter))
- // print("The letter is \(letter)")
+ if index.isMultiple(of: 2) {
+ print(index, letter)
+ }
 }
 
-//:  Create a `[String: String]` dictionary where the keys are names of states and the values are their capitals. Include at least three key/value pairs in your collection, with one of them being your home state. Now loop through this dictionary again, printing out the keys and values in a sentence, but add an if statement that will check if the current iteration is your home state. If it is, print("I found my home!") and break out of the loop.
+//:  Create a `[String: String]` dictionary where the keys are names of states and the 
+// values are their capitals. Include at least three key/value pairs in your 
+// collection, with one of them being your home state. Now loop through this dictionary 
+// again, printing out the keys and values in a sentence, but add an if statement that 
+// will check if the current iteration is your home state. If it is, print("I found my 
+// home!") and break out of the loop.
 
+var statesAndCapitals = ["North Carolina": "Raleigh", "South Carolina": "Columbia", "Tennessee": "Nashville", "Virginia": "Richmond", "West Virginia": "Charleston"]
 
-/*:
+for (state, capital) in statesAndCapitals {
+ print("\(state): \(capital)")
+ print(capital ,"is the capital of " , state)
+ if capital == "Raleigh" {
+ print("I found my home!")
+  break
+ }
+}
+ 
+ /*:
 [Previous](@previous)  |  page 5 of 6  |  [Next: App Exercise - Finding Movements](@next)
  */
