@@ -13,10 +13,12 @@ var movementHeartRates: [String: Int] = ["Walking": 85, "Running": 120, "Swimmin
 
 for (movement, movementHeartRate)  in movementHeartRates {
 if movementHeartRate > lowHR 
-{ continue}
+{ print( movement, "is above the low heartrate")
+ continue}
  else if movementHeartRate < highHR
- { continue }
- else { print("You could go" movement)}
+ {print("is below the high heart rate")
+  continue }
+ else { print("You could go", movement)}
 }
 
 /*:
